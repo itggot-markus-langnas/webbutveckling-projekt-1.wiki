@@ -22,3 +22,14 @@ Ida lyckades inte börja med hennes egna sida.
 Vad ska vi göra nästa gång?
 Fixa hovers på mina mina bilder.
 Thomas hoppas jag blir klar med hans sida och jag hoppas att Ida börjar med hennes.
+
+## 18/10-18
+
+Vad gick bra?
+Idag blev alla klara med sina sidor och vi lyckades länka ihop dem på min (Markus) dator. Vi är med andra ord typ klara nu.
+
+Vad hade vi för problem?
+Alla hade olika toolbars och vi hade lite strul att länka sidorna till varandra, men vi lyckades fixa allt till slut.
+
+Vad ska vi göra nästa gång?
+Ingenting, vi är klara
